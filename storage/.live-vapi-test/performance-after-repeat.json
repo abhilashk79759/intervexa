@@ -1,0 +1,45 @@
+{
+  "firstClick": 883,
+  "landing": {
+    "domReady": 1031,
+    "jsBytes": 208269,
+    "imageBytes": 23816,
+    "longTasks": [
+      88,
+      75,
+      185
+    ]
+  },
+  "loginMs": 2554,
+  "dashboardMs": 1188,
+  "evaluationMs": 3920,
+  "net": {
+    "login": [
+      {
+        "path": "/auth/v1/token",
+        "ms": 967
+      },
+      {
+        "path": "/api/auth/profile",
+        "ms": 719
+      }
+    ],
+    "dashboard-reload": [
+      {
+        "path": "/api/auth/profile",
+        "ms": 236
+      }
+    ],
+    "evaluation": [
+      {
+        "path": "/api/candidate/results",
+        "ms": 2860
+      },
+      {
+        "path": "/api/candidate/results",
+        "ms": 911
+      }
+    ]
+  },
+  "errors": []
+}

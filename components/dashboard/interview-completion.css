@@ -1,0 +1,44 @@
+.completion-page { min-height: 100dvh; background: #f3f6f8; color: #131c2d; color-scheme: light; }
+.completion-main { width: min(100%, 1240px); margin: auto; padding: 14px clamp(12px, 2vw, 25px) 24px; }
+.completion-crumb, .completion-crumb a { display: flex; align-items: center; gap: 10px; font-size: .85rem; }
+.completion-crumb { margin: 5px 0 14px; color: #465269; }
+.completion-crumb [aria-current] { color: #131c2d; font-weight: 700; }
+.completion-content { padding: clamp(16px, 2.7vw, 30px); border-radius: 22px; background: radial-gradient(ellipse at 0 0, #c9f0da 0, transparent 26%), radial-gradient(ellipse at 100% 0, #e4f8ec 0, transparent 28%), #fff; box-shadow: 0 6px 22px #1b355410; }
+.completion-hero { text-align: center; margin-bottom: 24px; }
+.completion-check { display: grid; place-items: center; width: 68px; height: 68px; margin: 0 auto 12px; border-radius: 19px; background: #08a454; color: white; }
+.completion-hero h1 { font-weight: 850; font-size: clamp(1.85rem, 4vw, 2.85rem); letter-spacing: -.045em; line-height: 1.15; }
+.completion-hero p { margin-top: 8px; }
+.completion-role, .completion-congratulations { color: #087237; font-weight: 750; }
+.completion-rounds { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.completion-card { background: #fff; border: 1px solid #dee6ed; border-radius: 17px; box-shadow: 0 4px 14px #1b35540b; }
+.completion-round { padding: 16px 20px; }
+.completion-round[data-tone='pass'] { border-color: #c8e9d6; background: #f9fdfa; }
+.completion-card h2 { font-size: clamp(1rem, 2vw, 1.2rem); font-weight: 800; letter-spacing: -.025em; }
+.completion-round h2 { display: flex; align-items: center; gap: 12px; }
+.completion-icon { display: grid; place-items: center; width: 43px; height: 43px; border-radius: 11px; color: #08743a; background: #dcf6e7; }
+.completion-round-score { display: flex; justify-content: space-around; align-items: center; gap: 12px; flex-wrap: wrap; min-height: 58px; margin: 8px 0; }
+.completion-round-score strong { font-size: clamp(1.7rem, 4.5vw, 2.8rem); font-weight: 850; letter-spacing: -.045em; }
+.completion-round[data-tone='pass'] .completion-round-score strong { color: #087237; }
+.completion-round[data-tone='fail'] .completion-round-score strong { color: #a02537; }
+.completion-pill { display: inline-flex; align-items: center; gap: 7px; border-radius: 999px; padding: 7px 13px; font-weight: 750; font-size: .9rem; text-transform: capitalize; }
+.completion-pill[data-tone='pass'] { color: #08652d; background: #d9f5e4; }
+.completion-pill[data-tone='fail'] { color: #a02537; background: #fce9ec; }
+.completion-explanation { text-align: center; font-size: .88rem; color: #465269; margin-bottom: 11px; }
+.completion-round-details { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); text-align: center; border-top: 1px solid #e4ebed; padding-top: 10px; gap: 5px; }
+.completion-round-details div + div { border-left: 1px solid #e4ebed; }
+.completion-round-details dt { font-size: .76rem; color: #465269; }
+.completion-round-details dd { margin-top: 3px; font-size: .86rem; font-weight: 800; }
+.completion-overall { display: grid; grid-template-columns: 1fr 1fr; align-items: center; margin-top: 18px; padding: 16px; }
+.completion-summary, .completion-status { border-left: 1px solid #e5eaf0; padding: 10px clamp(14px, 2vw, 24px); min-height: 130px; }
+.completion-summary ul { margin-top: 12px; display: grid; gap: 9px; }
+.completion-summary li { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; font-size: .87rem; }
+.completion-summary li i { width: 13px; height: 13px; border-radius: 4px; background: #00883c; }
+.completion-summary li:nth-child(2) i { background: #41bc7a; }
+.completion-summary li small { color: #556477; }
+.completion-status .completion-pill { margin: 8px 0; }
+.completion-status p { color: #465269; font-size: .9rem; }
+.completion-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 21px; }
+.completion-actions a { display: inline-flex; justify-content: center; align-items: center; gap: 8px; padding: 11px 22px; border: 1px solid #07823f; border-radius: 11px; color: #08652d; font-weight: 750; }
+.completion-actions a:first-child { background: #07823f; color: white; }
+.completion-actions a:hover { box-shadow: 0 3px 10px #00883c30; }
+@media (max-width: 570px) { .completion-rounds, .completion-overall { grid-template-columns: 1fr; } .completion-summary, .completion-status { border-left: 0; min-height: auto; } .completion-status { border-top: 1px solid #e5eaf0; } .completion-actions a { width: 100%; } }

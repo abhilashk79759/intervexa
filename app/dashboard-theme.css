@@ -1,0 +1,75 @@
+.dashboard-theme {
+  --workspace-bg: #f8fafc;
+  --workspace-surface: #fff;
+  --workspace-ink: #172033;
+  --workspace-muted: #526176;
+  --workspace-line: #e5e7eb;
+  --workspace-green: #059e50;
+  --workspace-green-dark: #047540;
+  --workspace-green-soft: #e8f8ef;
+  background: var(--workspace-bg);
+  color: var(--workspace-ink);
+  color-scheme: light;
+}
+
+.dashboard-theme .glass-panel {
+  background: var(--workspace-surface);
+  border: 1px solid var(--workspace-line);
+  box-shadow: 0 1px 3px #17203312, 0 4px 12px #17203308;
+  backdrop-filter: none;
+}
+
+.dashboard-theme .glass-card-hover:hover {
+  transform: none;
+  border-color: #b8d9c6;
+  box-shadow: 0 4px 12px #17203312;
+}
+
+.dashboard-theme :is([class*="bg-[#"], [class*="bg-white/"], [class*="bg-slate-950"], [class*="bg-slate-900"]) {
+  background-color: var(--workspace-bg);
+}
+
+.dashboard-theme :is([class*="bg-gradient-"], [class*="bg-violet-"], [class*="bg-purple-"], [class*="bg-indigo-"]) {
+  background-image: none;
+  background-color: var(--workspace-green-soft);
+}
+
+.dashboard-theme :is([class*="border-violet-"], [class*="border-white/"], [class*="border-slate-700"], [class*="border-slate-800"]) {
+  border-color: var(--workspace-line);
+}
+
+.dashboard-theme :is(.text-white, .text-slate-100, .text-slate-200) { color: var(--workspace-ink); }
+.dashboard-theme :is(.text-slate-300, .text-slate-400, .text-slate-500) { color: var(--workspace-muted); }
+.dashboard-theme :is([class*="text-violet-"], [class*="text-emerald-"], [class*="text-purple-"]) { color: #076439; }
+.dashboard-theme :is([class*="text-cyan-"], [class*="text-sky-"], [class*="text-blue-"]) { color: #1e54a0; }
+.dashboard-theme :is([class*="text-orange-"], [class*="text-amber-"]) { color: #8a4b07; }
+.dashboard-theme :is([class*="text-red-"], [class*="text-rose-"]) { color: #aa2337; }
+.dashboard-theme :is([class*="hover:text-white"], [class*="hover:text-violet-"]):hover { color: var(--workspace-green-dark); }
+
+.dashboard-theme :is(input:not([type="checkbox"]):not([type="radio"]), select, textarea) {
+  color: var(--workspace-ink);
+  background-color: var(--workspace-surface);
+  border-color: #dbe2ea;
+}
+.dashboard-theme :is(input, select, textarea, button, a):focus-visible {
+  outline: 2px solid var(--workspace-green-dark);
+  outline-offset: 2px;
+}
+.dashboard-theme :is(input[type="radio"], input[type="checkbox"]) { accent-color: var(--workspace-green-dark); }
+.dashboard-theme :is(table thead, table tr:nth-child(even)) { background-color: #f8fafc; }
+.dashboard-theme tbody tr { border-bottom: 1px solid #eef1f4; }
+
+.dashboard-theme :is(.dashboard-primary, .btn-violet-glow) {
+  background: var(--workspace-green-dark);
+  color: #fff;
+  box-shadow: none;
+}
+.dashboard-theme :is(.dashboard-primary, .btn-violet-glow):hover:not(:disabled) {
+  background: #065f36;
+  color: #fff;
+  box-shadow: none;
+  transform: none;
+}
+.dashboard-theme :is(.dashboard-primary, .btn-violet-glow) :is(span, svg) { color: inherit; }
+.dashboard-theme [role="progressbar"],
+.dashboard-theme [class*="h-full rounded-full bg-gradient-"] { background: var(--workspace-green); }
