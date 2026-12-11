@@ -42,3 +42,8 @@ storage/resumes/*.docx
 storage/resumes/*.doc
 
 
+
+.next.zip
+.next/
+node_modules/
+.env.local
